@@ -807,37 +807,6 @@ const Home = () => {
                             >
                                 Sign in with Google
                             </ActionButton>
-
-                            {/* Microsoft Sign In */}
-                            <ActionButton
-                                variant="outlined"
-                                startIcon={
-                                    <img
-                                        src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
-                                        alt="Microsoft"
-                                        style={{
-                                            width: 27,
-                                            height: 27,
-                                        }}
-                                    />
-                                }
-                                onClick={handleMicrosoftSignIn}
-                                sx={{
-                                    minHeight: "58px",
-                                    color: "#14264c",
-                                    border: "1px solid #d5deed",
-                                    backgroundColor: "#ffffff",
-                                    boxShadow: "0 5px 12px rgba(20,45,90,0.08)",
-
-                                    "&:hover": {
-                                        backgroundColor: "#f8faff",
-                                        borderColor: "#8ba9d9",
-                                        boxShadow: "0 8px 18px rgba(20,45,90,0.13)",
-                                    },
-                                }}
-                            >
-                                Sign in with Microsoft
-                            </ActionButton>
                         </Box>  
 
                         {/* OR Divider */}
